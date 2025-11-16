@@ -1,0 +1,135 @@
+/* 🌤 Global Styles */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #a8c0ff, #3f2b96);
+  color: #333;
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Heading */
+h1 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+/* 🔍 Search Box */
+.search-box {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+input {
+  padding: 12px 15px;
+  width: 250px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 25px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.clear-btn {
+  background-color: #ff4d4d;
+}
+
+.clear-btn:hover {
+  background-color: #cc0000;
+}
+
+/* 🧾 Weather Containers */
+.weather-container, .forecast-container {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 20px;
+  width: 85%;
+  max-width: 800px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.weather-container:hover, .forecast-container:hover {
+  transform: scale(1.02);
+}
+
+/* Forecast Cards */
+.forecast-card {
+  display: inline-block;
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 15px;
+  width: 130px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-5px);
+  background-color: #f1faff;
+}
+
+/* Search History */
+#historyList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+#historyList li {
+  cursor: pointer;
+  background-color: rgba(255,255,255,0.8);
+  padding: 8px;
+  margin: 6px auto;
+  width: 230px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+#historyList li:hover {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  color: #eee;
+  font-size: 14px;
+}
+.toggle-btn {
+  background-color: #28a745;
+}
+
+.toggle-btn:hover {
+  background-color: #1e7e34;
+}
